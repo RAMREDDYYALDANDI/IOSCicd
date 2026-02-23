@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+<listeners>
+ <listener class-name="Extent.Listeners" />
+</listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Tests.LandingTest"/>
+      
+      <class name="Tests.productlistselection"/>
+        <!-- 3. FINALLY, Run the Cart Validation we just built -->
+      <!---class name="Tests.CartTest"/>-->
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
